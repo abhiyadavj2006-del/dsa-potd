@@ -1,5 +1,6 @@
 // Day 9 — Shortest Path with at most k Nodes (Medium)
 // Date: 7 Dec 2026
+// Problem: https://www.geeksforgeeks.org/problems/shortest-path-with-at-most-k-nodes/1
 // Approach: At most k intermediate nodes = at most k+1 edges. Bellman-Ford style DP: relax all
 // edges k+1 times, each round from the previous round's distances (so a path uses at most one more
 // edge per round). Time O(k·E), space O(V).

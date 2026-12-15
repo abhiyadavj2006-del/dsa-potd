@@ -1,5 +1,6 @@
 // Day 7 — Count Strongly Connected Components (Medium)
 // Date: 5 Dec 2026
+// Problem: https://www.geeksforgeeks.org/problems/strongly-connected-components-kosarajus-algo/1
 // Approach: Kosaraju's algorithm: (1) DFS on the graph, recording vertices in finish order; (2) DFS
 // on the reversed graph, processing vertices in reverse finish order — each DFS tree is one SCC.
 // Fully iterative, so no recursion-depth risk at V = 10^5. Time O(V+E), space O(V+E).

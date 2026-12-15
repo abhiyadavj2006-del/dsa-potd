@@ -1,5 +1,6 @@
 // Day 16 — Reachable Rooms (Hard)
 // Date: 14 Dec 2026
+// Problem: https://www.geeksforgeeks.org/problems/kill-captain-america0228/1
 // Approach: Kosaraju SCC + condensation DAG: rooms reachable from everywhere are exactly the unique
 // sink SCC (every node's maximal path in the DAG ends at the unique sink, and sink nodes mutually
 // reach each other; no non-sink node is reachable from the sink). Answer is the sink SCC's size if

@@ -1,9 +1,10 @@
-# Daily DSA Solutions
+# DSA POTD — Daily GeeksforGeeks Solutions
 
-One problem every day. Daily DSA problem solutions in C++, part of a streak
-that started on **29 Nov 2026** and continues every day.
+One problem every day. Daily GeeksforGeeks Problem of the Day (POTD) solutions in C++,
+part of a streak that started on **29 Nov 2026** with the 21 Days POTD Challenge powered by NPCI —
+and continues every day after it.
 
-Each solution is tested locally against the problem examples before submitting.
+Each solution is tested locally against the problem examples before submitting on GeeksforGeeks.
 
 **Current streak: 17 days** (Day 1 = 29 Nov 2026)
 
@@ -11,23 +12,23 @@ Each solution is tested locally against the problem examples before submitting.
 
 | Day | Date | Problem | Difficulty | Solution |
 |---|---|---|---|---|
-| 1 | 29 Nov 2026 | Minimum Edges Between Two Vertices | Easy | [C++](solutions/day01-minimum-edges-between-two-vertices.cpp) |
-| 2 | 30 Nov 2026 | Count Paths Between Two Vertices | Medium | [C++](solutions/day02-count-paths-between-two-vertices.cpp) |
-| 3 | 1 Dec 2026 | Undirected Graph Cycle | Medium | [C++](solutions/day03-undirected-graph-cycle.cpp) |
-| 4 | 2 Dec 2026 | Bipartite Graph | Medium | [C++](solutions/day04-bipartite-graph.cpp) |
-| 5 | 3 Dec 2026 | M-Coloring Problem | Medium | [C++](solutions/day05-m-coloring-problem.cpp) |
-| 6 | 4 Dec 2026 | Directed Graph Cycle | Medium | [C++](solutions/day06-directed-graph-cycle.cpp) |
-| 7 | 5 Dec 2026 | Count Strongly Connected Components | Medium | [C++](solutions/day07-count-strongly-connected-components.cpp) |
-| 8 | 6 Dec 2026 | Ancestor Nodes in DAG | Medium | [C++](solutions/day08-ancestor-nodes-in-dag.cpp) |
-| 9 | 7 Dec 2026 | Shortest Path with at most k Nodes | Medium | [C++](solutions/day09-shortest-path-with-at-most-k-nodes.cpp) |
-| 10 | 8 Dec 2026 | Minimum Spanning Tree | Medium | [C++](solutions/day10-minimum-spanning-tree.cpp) |
-| 11 | 9 Dec 2026 | Minimum Weight Cycle | Hard | [C++](solutions/day11-minimum-weight-cycle.cpp) |
-| 12 | 10 Dec 2026 | Shortest Cycle | Hard | [C++](solutions/day12-shortest-cycle.cpp) |
-| 13 | 11 Dec 2026 | Graph Diameter | Medium | [C++](solutions/day13-graph-diameter.cpp) |
-| 14 | 12 Dec 2026 | Minimum Height Roots | Medium | [C++](solutions/day14-minimum-height-roots.cpp) |
-| 15 | 13 Dec 2026 | Longest Cycle in Special Graph | Hard | [C++](solutions/day15-longest-cycle-in-special-graph.cpp) |
-| 16 | 14 Dec 2026 | Reachable Rooms | Hard | [C++](solutions/day16-reachable-rooms.cpp) |
-| 17 | 15 Dec 2026 | Level of Node | Medium | [C++](solutions/day17-level-of-node.cpp) |
+| 1 | 29 Nov 2026 | [Minimum Edges Between Two Vertices](https://www.geeksforgeeks.org/problems/minimum-number-of-edges-between-two-vertices/1) | Easy | [C++](solutions/day01-minimum-edges-between-two-vertices.cpp) |
+| 2 | 30 Nov 2026 | [Count Paths Between Two Vertices](https://www.geeksforgeeks.org/problems/possible-paths-between-2-vertices-1587115620/1) | Medium | [C++](solutions/day02-count-paths-between-two-vertices.cpp) |
+| 3 | 1 Dec 2026 | [Undirected Graph Cycle](https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1) | Medium | [C++](solutions/day03-undirected-graph-cycle.cpp) |
+| 4 | 2 Dec 2026 | [Bipartite Graph](https://www.geeksforgeeks.org/problems/bipartite-graph/1) | Medium | [C++](solutions/day04-bipartite-graph.cpp) |
+| 5 | 3 Dec 2026 | [M-Coloring Problem](https://www.geeksforgeeks.org/problems/m-coloring-problem-1587115620/1) | Medium | [C++](solutions/day05-m-coloring-problem.cpp) |
+| 6 | 4 Dec 2026 | [Directed Graph Cycle](https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1) | Medium | [C++](solutions/day06-directed-graph-cycle.cpp) |
+| 7 | 5 Dec 2026 | [Count Strongly Connected Components](https://www.geeksforgeeks.org/problems/strongly-connected-components-kosarajus-algo/1) | Medium | [C++](solutions/day07-count-strongly-connected-components.cpp) |
+| 8 | 6 Dec 2026 | [Ancestor Nodes in DAG](https://www.geeksforgeeks.org/problems/ancestor-nodes-in-dag/1) | Medium | [C++](solutions/day08-ancestor-nodes-in-dag.cpp) |
+| 9 | 7 Dec 2026 | [Shortest Path with at most k Nodes](https://www.geeksforgeeks.org/problems/shortest-path-with-at-most-k-nodes/1) | Medium | [C++](solutions/day09-shortest-path-with-at-most-k-nodes.cpp) |
+| 10 | 8 Dec 2026 | [Minimum Spanning Tree](https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1) | Medium | [C++](solutions/day10-minimum-spanning-tree.cpp) |
+| 11 | 9 Dec 2026 | [Minimum Weight Cycle](https://www.geeksforgeeks.org/problems/minimum-weight-cycle/1) | Hard | [C++](solutions/day11-minimum-weight-cycle.cpp) |
+| 12 | 10 Dec 2026 | [Shortest Cycle](https://www.geeksforgeeks.org/problems/shortest-cycle/1) | Hard | [C++](solutions/day12-shortest-cycle.cpp) |
+| 13 | 11 Dec 2026 | [Graph Diameter](https://www.geeksforgeeks.org/problems/diameter-of-a-graph/1) | Medium | [C++](solutions/day13-graph-diameter.cpp) |
+| 14 | 12 Dec 2026 | [Minimum Height Roots](https://www.geeksforgeeks.org/problems/minimum-height-roots/1) | Medium | [C++](solutions/day14-minimum-height-roots.cpp) |
+| 15 | 13 Dec 2026 | [Longest Cycle in Special Graph](https://www.geeksforgeeks.org/problems/length-of-longest-cycle-in-a-graph/1) | Hard | [C++](solutions/day15-longest-cycle-in-special-graph.cpp) |
+| 16 | 14 Dec 2026 | [Reachable Rooms](https://www.geeksforgeeks.org/problems/kill-captain-america0228/1) | Hard | [C++](solutions/day16-reachable-rooms.cpp) |
+| 17 | 15 Dec 2026 | [Level of Node](https://www.geeksforgeeks.org/problems/level-of-nodes-1587115620/1) | Medium | [C++](solutions/day17-level-of-node.cpp) |
 
 ---
 

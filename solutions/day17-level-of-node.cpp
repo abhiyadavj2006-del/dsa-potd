@@ -1,5 +1,6 @@
 // Day 17 — Level of Node (Medium)
 // Date: 15 Dec 2026
+// Problem: https://www.geeksforgeeks.org/problems/level-of-nodes-1587115620/1
 // Approach: BFS from vertex 0 (unweighted graph → first reach is minimum edges). Distance array
 // initialised -1; return dist[x] when popped, else -1. Time O(V+E), space O(V).
 

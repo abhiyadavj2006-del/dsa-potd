@@ -1,5 +1,6 @@
 // Day 4 — Bipartite Graph (Medium)
 // Date: 2 Dec 2026
+// Problem: https://www.geeksforgeeks.org/problems/bipartite-graph/1
 // Approach: BFS 2-colouring over every component: colour the start vertex 0, give each uncoloured
 // neighbour the opposite colour; if a neighbour already has the same colour as the current vertex,
 // the graph is not bipartite. Iterative BFS avoids recursion-depth risk at V up to 5×10^4. Time

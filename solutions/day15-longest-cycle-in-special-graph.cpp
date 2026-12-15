@@ -1,5 +1,6 @@
 // Day 15 — Longest Cycle in Special Graph (Hard)
 // Date: 13 Dec 2026
+// Problem: https://www.geeksforgeeks.org/problems/length-of-longest-cycle-in-a-graph/1
 // Approach: Visited-timestamp walk on a functional graph: from each unvisited node, follow the
 // single outgoing edge recording the step index at which each node was first seen in this
 // traversal. If the walk revisits a node from the same traversal, the difference in step indices is

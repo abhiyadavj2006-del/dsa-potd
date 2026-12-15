@@ -1,5 +1,6 @@
 // Day 13 — Graph Diameter (Medium)
 // Date: 11 Dec 2026
+// Problem: https://www.geeksforgeeks.org/problems/diameter-of-a-graph/1
 // Approach: Two BFS passes (tree diameter): BFS from any node (0) — the farthest node is one end of
 // a diameter; BFS from that end — the farthest distance is the diameter. Time O(V+E), space O(V).
 

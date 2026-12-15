@@ -1,5 +1,6 @@
 // Day 11 — Minimum Weight Cycle (Hard)
 // Date: 9 Dec 2026
+// Problem: https://www.geeksforgeeks.org/problems/minimum-weight-cycle/1
 // Approach: For every edge (u, v, w): remove that edge and run Dijkstra from u — the shortest u→v
 // path in the remaining graph plus w is the lightest cycle through that edge. Take the minimum over
 // all edges. Time O(E · (E log V)), space O(V). n ≤ 100, so this is easily fast enough.

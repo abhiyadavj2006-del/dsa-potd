@@ -1,5 +1,6 @@
 // Day 8 — Ancestor Nodes in DAG (Medium)
 // Date: 6 Dec 2026
+// Problem: https://www.geeksforgeeks.org/problems/ancestor-nodes-in-dag/1
 // Approach: Topological sort (Kahn's algorithm), then propagate ancestor bitsets along edges in
 // topo order: for edge u→v, ancestors[v] |= ancestors[u] ∪ {u}. Collecting set bits in ascending
 // index order gives each vertex's ancestors sorted. Time O(V^2/wordsize + E), space

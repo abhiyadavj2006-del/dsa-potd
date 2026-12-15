@@ -1,5 +1,6 @@
 // Day 1 — Minimum Edges Between Two Vertices (Easy)
 // Date: 29 Nov 2026
+// Problem: https://www.geeksforgeeks.org/problems/minimum-number-of-edges-between-two-vertices/1
 // Approach: BFS from u (unweighted graph → BFS gives shortest path in edges). Keep a distance
 // array, return dist[v] when reached, else -1. Time O(V+E), space O(V).
 
