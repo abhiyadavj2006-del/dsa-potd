@@ -1,6 +1,5 @@
 // Day 3 — Undirected Graph Cycle (Medium)
 // Date: 1 Dec 2026
-// Problem: https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1
 // Approach: BFS with parent tracking, run over every component. A visited neighbour that is not the
 // parent means a back edge → cycle. Iterative BFS avoids recursion-depth risk at V up to 5×10^4.
 // Time O(V+E), space O(V).

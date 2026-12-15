@@ -1,6 +1,5 @@
 // Day 5 — M-Coloring Problem (Medium)
 // Date: 3 Dec 2026
-// Problem: https://www.geeksforgeeks.org/problems/m-coloring-problem-1587115620/1
 // Approach: Backtracking graph colouring: colour vertices one by one (0..V-1), trying each colour
 // 1..m for the current vertex; a colour is safe if no neighbour already has it. If a colour leads
 // to a full colouring, return true; otherwise backtrack and try the next colour. V ≤ 10, so worst

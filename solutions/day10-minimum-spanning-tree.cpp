@@ -1,6 +1,5 @@
 // Day 10 — Minimum Spanning Tree (Medium)
 // Date: 8 Dec 2026
-// Problem: https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1
 // Approach: Prim's algorithm with a min-heap: start from node 0, repeatedly add the cheapest edge
 // connecting the growing MST to an unvisited vertex. Time O(E log V), space O(V).
 

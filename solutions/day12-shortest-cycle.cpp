@@ -1,6 +1,5 @@
 // Day 12 — Shortest Cycle (Hard)
 // Date: 10 Dec 2026
-// Problem: https://www.geeksforgeeks.org/problems/shortest-cycle/1
 // Approach: BFS from every vertex s. In the BFS tree, when an edge (u, v) leads to an
 // already-visited vertex v that is not u's parent, it closes a cycle through s of length dist[u] +
 // dist[v] + 1. Take the minimum over all edges and all sources; if none found, return -1. Time

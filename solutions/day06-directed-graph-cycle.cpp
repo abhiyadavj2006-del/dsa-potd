@@ -1,6 +1,5 @@
 // Day 6 — Directed Graph Cycle (Medium)
 // Date: 4 Dec 2026
-// Problem: https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1
 // Approach: Kahn's algorithm (topological sort): compute indegree of every vertex, queue all
 // zero-indegree vertices, repeatedly remove a vertex and decrement its neighbours' indegrees. If
 // every vertex gets processed, the graph is acyclic; any vertex left unprocessed is part of (or

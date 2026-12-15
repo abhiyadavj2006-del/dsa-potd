@@ -1,6 +1,5 @@
 // Day 14 — Minimum Height Roots (Medium)
 // Date: 12 Dec 2026
-// Problem: https://www.geeksforgeeks.org/problems/minimum-height-roots/1
 // Approach: Leaf peeling (topological trimming): repeatedly remove all current leaves layer by
 // layer until at most 2 nodes remain — those are the tree's center(s), i.e. the minimum-height
 // roots. Time O(V), space O(V).

@@ -1,6 +1,5 @@
 // Day 2 — Count Paths Between Two Vertices (Medium)
 // Date: 30 Nov 2026
-// Problem: https://www.geeksforgeeks.org/problems/possible-paths-between-2-vertices-1587115620/1
 // Approach: Topological sort (Kahn's algorithm) + DP in reverse topological order. dp[x] = number
 // of paths from x to v; dp[v] = 1; for every other node dp[node] = sum of dp[neighbour] mod 1e9+7.
 // Answer dp[u]. Time O(V+E), space O(V). (Memoised DFS would also work but recursion depth up to
