@@ -6,7 +6,7 @@ and continues every day after it.
 
 Each solution is tested locally against the problem examples before submitting on GeeksforGeeks.
 
-**Current streak: 18 days** (Day 1 = 29 Nov 2026)
+**Current streak: 19 days** (Day 1 = 29 Nov 2026)
 
 ## Streak
 
@@ -30,6 +30,7 @@ Each solution is tested locally against the problem examples before submitting o
 | 16 | 14 Dec 2026 | [Reachable Rooms](https://www.geeksforgeeks.org/problems/kill-captain-america0228/1) | Hard | [C++](solutions/day16-reachable-rooms.cpp) |
 | 17 | 15 Dec 2026 | [Level of Node](https://www.geeksforgeeks.org/problems/level-of-nodes-1587115620/1) | Medium | [C++](solutions/day17-level-of-node.cpp) |
 | 18 | 16 Dec 2026 | [Euler Circuit and Path](https://www.geeksforgeeks.org/problems/euler-circuit-and-path/1) | Medium | [C++](solutions/day18-euler-circuit-and-path.cpp) |
+| 19 | 17 Dec 2026 | [Graph is Tree or Not](https://www.geeksforgeeks.org/problems/is-it-a-tree/1) | Medium | [C++](solutions/day19-graph-is-tree-or-not.cpp) |
 
 ---
 
