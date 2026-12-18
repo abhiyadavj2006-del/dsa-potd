@@ -6,7 +6,7 @@ and continues every day after it.
 
 Each solution is tested locally against the problem examples before submitting on GeeksforGeeks.
 
-**Current streak: 20 days** (Day 1 = 29 Nov 2026)
+**Current streak: 21 days** (Day 1 = 29 Nov 2026)
 
 ## Streak
 
@@ -33,6 +33,8 @@ Each solution is tested locally against the problem examples before submitting o
 | 19 | 17 Dec 2026 | [Graph is Tree or Not](https://www.geeksforgeeks.org/problems/is-it-a-tree/1) | Medium | [C++](solutions/day19-graph-is-tree-or-not.cpp) |
 
 | 20 | 18 Dec 2026 | [Shortest Path from Source to Destination](https://www.geeksforgeeks.org/problems/shortest-path-in-weighted-undirected-graph/1) | Medium | [C++](solutions/day20-shortest-path-from-source-to-destination.cpp) |
+
+| 21 | 19 Dec 2026 | [Minimize the Heights](https://www.geeksforgeeks.org/problems/minimize-the-heights3351/1) | Medium | [C++](solutions/day21-minimize-the-heights.cpp) |
 
 ---
 
