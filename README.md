@@ -6,7 +6,7 @@ and continues every day after it.
 
 Each solution is tested locally against the problem examples before submitting on GeeksforGeeks.
 
-**Current streak: 21 days** (Day 1 = 29 Nov 2026)
+**Current streak: 22 days** (Day 1 = 29 Nov 2026)
 
 ## Streak
 
@@ -35,6 +35,8 @@ Each solution is tested locally against the problem examples before submitting o
 | 20 | 18 Dec 2026 | [Shortest Path from Source to Destination](https://www.geeksforgeeks.org/problems/shortest-path-in-weighted-undirected-graph/1) | Medium | [C++](solutions/day20-shortest-path-from-source-to-destination.cpp) |
 
 | 21 | 19 Dec 2026 | [Minimize the Heights](https://www.geeksforgeeks.org/problems/minimize-the-heights3351/1) | Medium | [C++](solutions/day21-minimize-the-heights.cpp) |
+
+| 22 | 20 Dec 2026 | [Longest Common Substring](https://www.geeksforgeeks.org/problems/longest-common-substring1452/1) | Medium | [C++](solutions/day22-longest-common-substring.cpp) |
 
 ---
 
