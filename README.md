@@ -6,7 +6,7 @@ and continues every day after it.
 
 Each solution is tested locally against the problem examples before submitting on GeeksforGeeks.
 
-**Current streak: 22 days** (Day 1 = 29 Nov 2026)
+**Current streak: 23 days** (Day 1 = 29 Nov 2026)
 
 ## Streak
 
@@ -41,3 +41,5 @@ Each solution is tested locally against the problem examples before submitting o
 ---
 
 By [Abhi Yadav](https://github.com/abhiyadavj2006-del) — BTech CSE, Goel Institute of Technology and Management, Lucknow.
+
+| 23 | 21 Dec 2026 | [Original Array from Prefix Sums](https://www.geeksforgeeks.org/problems/original-array-from-prefix-sums/1) | Easy | [C++](solutions/day23-original-array-from-prefix-sums.cpp) |
