@@ -6,7 +6,7 @@ and continues every day after it.
 
 Each solution is tested locally against the problem examples before submitting on GeeksforGeeks.
 
-**Current streak: 24 days** (Day 1 = 29 Nov 2026)
+**Current streak: 25 days** (Day 1 = 29 Nov 2026)
 
 ## Streak
 
@@ -45,3 +45,5 @@ By [Abhi Yadav](https://github.com/abhiyadavj2006-del) — BTech CSE, Goel Insti
 | 23 | 21 Dec 2026 | [Original Array from Prefix Sums](https://www.geeksforgeeks.org/problems/original-array-from-prefix-sums/1) | Easy | [C++](solutions/day23-original-array-from-prefix-sums.cpp) |
 
 | 24 | 22 Dec 2026 | [Total Point Counts from Intervals](https://www.geeksforgeeks.org/problems/total-point-counts-from-intervals/1) | Easy | [C++](solutions/day24-total-point-counts-from-intervals.cpp) |
+
+| 25 | 23 Dec 2026 | [Largest Permutation with Corner Insertions](https://www.geeksforgeeks.org/problems/lexicographically-largest-permutation/1) | Easy | [C++](solutions/day25-largest-permutation-with-corner-insertions.cpp) |
