@@ -6,7 +6,7 @@ and continues every day after it.
 
 Each solution is tested locally against the problem examples before submitting on GeeksforGeeks.
 
-**Current streak: 27 days** (Day 1 = 29 Nov 2026)
+**Current streak: 28 days** (Day 1 = 29 Nov 2026)
 
 ## Streak
 
@@ -51,3 +51,5 @@ By [Abhi Yadav](https://github.com/abhiyadavj2006-del) — BTech CSE, Goel Insti
 | 26 | 24 Dec 2026 | [Longest Equal Subarray with K Increments](https://www.geeksforgeeks.org/problems/longest-equal-subarray-with-at-most-k-increments/1) | Medium | [C++](solutions/day26-longest-equal-subarray-with-k-increments.cpp) |
 
 | 27 | 25 Dec 2026 | [Nth Term of Product Sequence](https://www.geeksforgeeks.org/problems/nth-term-in-product-of-previous-k-terms-series/1) | Medium | [C++](solutions/day27-nth-term-of-product-sequence.cpp) |
+
+| 28 | 26 Dec 2026 | [Minimum Deques to Sort Array](https://www.geeksforgeeks.org/problems/minimum-deques-to-sort-an-array/1) | Medium | [C++](solutions/day28-minimum-deques-to-sort-array.cpp) |
