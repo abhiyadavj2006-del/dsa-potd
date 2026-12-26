@@ -6,7 +6,7 @@ and continues every day after it.
 
 Each solution is tested locally against the problem examples before submitting on GeeksforGeeks.
 
-**Current streak: 28 days** (Day 1 = 29 Nov 2026)
+**Current streak: 29 days** (Day 1 = 29 Nov 2026)
 
 ## Streak
 
@@ -53,3 +53,5 @@ By [Abhi Yadav](https://github.com/abhiyadavj2006-del) — BTech CSE, Goel Insti
 | 27 | 25 Dec 2026 | [Nth Term of Product Sequence](https://www.geeksforgeeks.org/problems/nth-term-in-product-of-previous-k-terms-series/1) | Medium | [C++](solutions/day27-nth-term-of-product-sequence.cpp) |
 
 | 28 | 26 Dec 2026 | [Minimum Deques to Sort Array](https://www.geeksforgeeks.org/problems/minimum-deques-to-sort-an-array/1) | Medium | [C++](solutions/day28-minimum-deques-to-sort-array.cpp) |
+
+| 29 | 27 Dec 2026 | [Lexicographically Largest Bitonic Sequence](https://www.geeksforgeeks.org/problems/lexicographically-largest-bitonic-sequence--104046/1) | Easy | [C++](solutions/day29-lexicographically-largest-bitonic-sequence.cpp) |
