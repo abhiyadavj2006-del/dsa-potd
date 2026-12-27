@@ -6,7 +6,7 @@ and continues every day after it.
 
 Each solution is tested locally against the problem examples before submitting on GeeksforGeeks.
 
-**Current streak: 29 days** (Day 1 = 29 Nov 2026)
+**Current streak: 30 days** (Day 1 = 29 Nov 2026)
 
 ## Streak
 
@@ -55,3 +55,4 @@ By [Abhi Yadav](https://github.com/abhiyadavj2006-del) — BTech CSE, Goel Insti
 | 28 | 26 Dec 2026 | [Minimum Deques to Sort Array](https://www.geeksforgeeks.org/problems/minimum-deques-to-sort-an-array/1) | Medium | [C++](solutions/day28-minimum-deques-to-sort-array.cpp) |
 
 | 29 | 27 Dec 2026 | [Lexicographically Largest Bitonic Sequence](https://www.geeksforgeeks.org/problems/lexicographically-largest-bitonic-sequence--104046/1) | Easy | [C++](solutions/day29-lexicographically-largest-bitonic-sequence.cpp) |
+| 30 | 28 Dec 2026 | [Sum of Subarray Ranges](https://www.geeksforgeeks.org/problems/sum-of-subarray-ranges--102202/1) | Medium | [C++](solutions/day30-sum-of-subarray-ranges.cpp) |
