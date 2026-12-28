@@ -6,7 +6,7 @@ and continues every day after it.
 
 Each solution is tested locally against the problem examples before submitting on GeeksforGeeks.
 
-**Current streak: 30 days** (Day 1 = 29 Nov 2026)
+**Current streak: 31 days** (Day 1 = 29 Nov 2026)
 
 ## Streak
 
@@ -56,3 +56,4 @@ By [Abhi Yadav](https://github.com/abhiyadavj2006-del) — BTech CSE, Goel Insti
 
 | 29 | 27 Dec 2026 | [Lexicographically Largest Bitonic Sequence](https://www.geeksforgeeks.org/problems/lexicographically-largest-bitonic-sequence--104046/1) | Easy | [C++](solutions/day29-lexicographically-largest-bitonic-sequence.cpp) |
 | 30 | 28 Dec 2026 | [Sum of Subarray Ranges](https://www.geeksforgeeks.org/problems/sum-of-subarray-ranges--102202/1) | Medium | [C++](solutions/day30-sum-of-subarray-ranges.cpp) |
+| 31 | 29 Dec 2026 | [Minimum Subsets with Distinct](https://www.geeksforgeeks.org/problems/minimum-subsets-with-distinct-elements/1) | Easy | [C++](solutions/day31-minimum-subsets-with-distinct.cpp) |
