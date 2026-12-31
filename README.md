@@ -6,7 +6,7 @@ and continues every day after it.
 
 Each solution is tested locally against the problem examples before submitting on GeeksforGeeks.
 
-**Current streak: 1 day** (restarted 31 Dec 2026; longest streak 31 days, 29 Nov–29 Dec 2026. Day 32 / 30 Dec problem was not scheduled at the midnight checks and appeared later, resetting the streak; 32 POTDs solved overall)
+**Current streak: 2 days** (restarted 31 Dec 2026; longest streak 31 days, 29 Nov–29 Dec 2026. Day 32 / 30 Dec problem was not scheduled at the midnight checks and appeared later, resetting the streak; 33 POTDs solved overall)
 
 ## Streak
 
@@ -59,3 +59,4 @@ By [Abhi Yadav](https://github.com/abhiyadavj2006-del) — BTech CSE, Goel Insti
 | 31 | 29 Dec 2026 | [Minimum Subsets with Distinct](https://www.geeksforgeeks.org/problems/minimum-subsets-with-distinct-elements/1) | Easy | [C++](solutions/day31-minimum-subsets-with-distinct.cpp) |
 | 32 | 30 Dec 2026 | Bridge and Torch | Medium | — (not scheduled at midnight checks; streak reset) |
 | 33 | 31 Dec 2026 | [Initial Arrangement of Cards](https://www.geeksforgeeks.org/problems/card-rotation5834/1) | Medium | [C++](solutions/day33-initial-arrangement-of-cards.cpp) |
+| 34 | 1 Jan 2027 | [Split into Sorted Subsequences](https://www.geeksforgeeks.org/problems/split-into-subsequences/1) | Medium | [C++](solutions/day34-split-into-sorted-subsequences.cpp) |
